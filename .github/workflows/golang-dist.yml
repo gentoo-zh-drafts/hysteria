@@ -12,7 +12,7 @@ jobs:
       contents: write
     steps:
       - name: Create golang dist
-        uses: projg2/golang-dist-action@v1
+        uses: peeweep/golang-dist-action@go-work
         with:
           dist-filename: hysteria-app-v2.6.5
           vendor-dir: hysteria-app-v2.6.5
